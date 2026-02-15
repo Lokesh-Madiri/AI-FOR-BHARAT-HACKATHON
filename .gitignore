@@ -1,0 +1,17 @@
+# Ignore everything at root
+/*
+
+# But track the .kiro directory
+!/.kiro/
+
+# Inside .kiro, ignore everything
+/.kiro/*
+
+# Except the specs folder
+!/.kiro/specs/
+
+# Track all contents inside specs
+!/.kiro/specs/**
+
+# Also track .gitignore itself
+!.gitignore
